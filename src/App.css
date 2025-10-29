@@ -1,0 +1,49 @@
+/* whole page center */
+body {
+  
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  background: url('public/BB1msOP5.jpg');
+}
+
+/* main box */
+.box {
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* input box */
+.input-val {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #dddada;
+  border-radius: 40px;
+  background-color: #f3eeee;
+  color:black;
+  width: 389px;
+  outline: none;
+}
+
+/* button with icon */
+.btn {
+  background-color: white;
+  border: none;
+  color: black;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 40px;
+  padding: 8px 20px;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #ecdfdf;
+}
